@@ -24,7 +24,7 @@ export default function Home() {
               </h1>
               <Link
                 href="/generate"
-                className="w-fit bg-creamy py-4 px-6 mt-20 rounded-2xl text-2xl text-office-green font-semibold"
+                className="w-fit bg-creamy py-4 px-6 mt-20 rounded-2xl text-2xl text-office-green font-medium"
               >
                 Get started
               </Link>

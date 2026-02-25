@@ -3,12 +3,12 @@ import { Ubuntu, Quicksand } from "next/font/google";
 import "./globals.css";
 
 const ubuntu = Ubuntu({
-  weight: ["400", "700"],
+  weight: ["400", "500", "700"],
   variable: "--font-ubuntu",
 });
 
 const quicksand = Quicksand({
-  weight: ["400", "600", "700"],
+  weight: ["400", "500", "700"],
   variable: "--font-quicksand",
 });
 
