@@ -14,6 +14,9 @@
   --color-dark-green: var(--dark-green);
   --color-creamy: var(--creamy);
   --color-office-green: var(--office-green);
+
+  --font-sans: var(--font-quicksand), ui-sans-serif, system-ui;
+  --font-ubuntu: var(--font-ubuntu), ui-sans-serif, system-ui;
 }
 
 body {
