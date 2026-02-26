@@ -16,15 +16,15 @@ export default function Home() {
           </header>
           <div className="flex flex-col flex-1 justify-between gap-2 mt-20">
             <div className="flex flex-col text-creamy">
-              <span className="text-4xl font-semibold">
+              <span className="text-2xl font-semibold md:text-4xl">
                 AI-Powered recipe generator
               </span>
-              <h1 className="text-8xl font-ubuntu font-bold mt-2">
+              <h1 className="text-6xl font-ubuntu font-bold mt-2 md:text-8xl">
                 Code à Cuisine
               </h1>
               <Link
-                href="/generate"
-                className="w-fit bg-creamy py-4 px-6 mt-20 rounded-2xl text-2xl text-office-green font-medium"
+                href="/generate-recipe"
+                className="w-fit bg-creamy py-4 px-6 mt-20 rounded-2xl md:text-2xl text-office-green font-medium"
               >
                 Get started
               </Link>
@@ -40,7 +40,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="flex flex-col justify-between max-h-full relative">
+        <div className="flex flex-col justify-between max-h-full min-h-full absolute right-0 translate-x-1/2 lg:relative lg:translate-x-0">
           <Image
             src="/images/hero-plate-1.png"
             alt="plate with food"
